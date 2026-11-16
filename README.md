@@ -1,5 +1,5 @@
 
-# Practica5, Alejandro y Celia
+# Practica5 Alejandro, Celia y Paula
 Hola grupo
 
-Estamos working
+Estamos working, nos queda la segunda parte
