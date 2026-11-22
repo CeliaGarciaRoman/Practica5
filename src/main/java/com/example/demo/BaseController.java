@@ -12,6 +12,7 @@ import org.springframework.web.bind.annotation.RestController;
 @RequestMapping("/api/base")
 public class BaseController {
 
+	// Indica si el ciclo UV está activo; se actualiza al iniciar o detener la desinfección.
 	private final AtomicBoolean desinfeccionActiva = new AtomicBoolean(false);
 
 	@GetMapping
