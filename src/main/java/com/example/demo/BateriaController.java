@@ -24,4 +24,10 @@ public class BateriaController {
         porcentaje = 100;
         return "Bateria cargada al 100%";
     }
+    // Simular un uso del cepillo, que gasta un 10% de batería
+@PostMapping("/usar")
+public String usarCepillo() {
+    porcentaje = porcentaje - 10;
+    return "Cepillo usado. Bateria al " + porcentaje + "%";
+}
 }
