@@ -5,7 +5,7 @@ Práctica 5 GitHub
 
 # Integrantes
 Celia García Román
-
+Alejandro Lavado Monzón
 ## Control sencillo de la base UV
 
 La API permite consultar y cambiar el estado del ciclo de desinfección de la
