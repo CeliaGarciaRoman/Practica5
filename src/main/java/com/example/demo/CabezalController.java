@@ -9,7 +9,8 @@ import org.springframework.web.bind.annotation.RestController;
 @RequestMapping("/api/cabezal")
 public class CabezalController {
 
-        // Días que se recomienda usar un cabezal antes de cambiarlo
+        // Días que se recomienda usar un cabezal antes de cambiarlo// Los dentistas recomiendan cambiar el cabezal cada 3 meses (90 días),
+        // porque las cerdas se desgastan y dejan de limpiar bien
     private static final int DIAS_MAXIMOS = 90;
 
     // Días que lleva en uso el cabezal actual
@@ -31,3 +32,4 @@ public class CabezalController {
         return "Cabezal nuevo colocado. Dias de uso: 0";
     }
 }
+
