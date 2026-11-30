@@ -1,9 +1,10 @@
 
-# Practica5 Alejandro, Celia y Paula
-Hola grupo
+# Practica5 SmartBrush
 
-Estamos working, nos queda la segunda parte, vamos a hacer lo de las ramas 
-777
+Práctica 5 GitHub
+
+# Integrantes
+Celia García Román
 
 ## Control sencillo de la base UV
 
